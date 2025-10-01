@@ -65,6 +65,7 @@
 {"indicator_id": "kr.cpi.headline.m", "date": "2025-05-01", "value": 116.27, "unit": "2020=100", "source": "ECOS"}
 {"indicator_id": "kr.cpi.headline.m", "date": "2025-06-01", "value": 116.31, "unit": "2020=100", "source": "ECOS"}
 {"indicator_id": "kr.cpi.headline.m", "date": "2025-07-01", "value": 116.52, "unit": "2020=100", "source": "ECOS"}
+{"indicator_id": "kr.cpi.headline.m", "date": "2025-08-01", "value": 116.45, "unit": "2020=100", "source": "ECOS"}
 {"indicator_id": "kr.cpi.core.m", "date": "2020-01-01", "value": 99.84, "unit": "2020=100", "source": "ECOS"}
 {"indicator_id": "kr.cpi.core.m", "date": "2020-02-01", "value": 100.07, "unit": "2020=100", "source": "ECOS"}
 {"indicator_id": "kr.cpi.core.m", "date": "2020-03-01", "value": 99.75, "unit": "2020=100", "source": "ECOS"}
@@ -132,6 +133,7 @@
 {"indicator_id": "kr.cpi.core.m", "date": "2025-05-01", "value": 113.1, "unit": "2020=100", "source": "ECOS"}
 {"indicator_id": "kr.cpi.core.m", "date": "2025-06-01", "value": 113.17, "unit": "2020=100", "source": "ECOS"}
 {"indicator_id": "kr.cpi.core.m", "date": "2025-07-01", "value": 113.47, "unit": "2020=100", "source": "ECOS"}
+{"indicator_id": "kr.cpi.core.m", "date": "2025-08-01", "value": 112.84, "unit": "2020=100", "source": "ECOS"}
 {"indicator_id": "kr.ppi.m", "date": "2020-01-01", "value": 101.02, "unit": "2020=100", "source": "ECOS"}
 {"indicator_id": "kr.ppi.m", "date": "2020-02-01", "value": 100.69, "unit": "2020=100", "source": "ECOS"}
 {"indicator_id": "kr.ppi.m", "date": "2020-03-01", "value": 99.8, "unit": "2020=100", "source": "ECOS"}
@@ -400,6 +402,7 @@
 {"indicator_id": "kr.current.account.m", "date": "2025-04-01", "value": 9596.9, "unit": "백만달러", "source": "ECOS"}
 {"indicator_id": "kr.current.account.m", "date": "2025-05-01", "value": 10285.4, "unit": "백만달러", "source": "ECOS"}
 {"indicator_id": "kr.current.account.m", "date": "2025-06-01", "value": 10408.8, "unit": "백만달러", "source": "ECOS"}
+{"indicator_id": "kr.current.account.m", "date": "2025-07-01", "value": 10139.5, "unit": "백만달러", "source": "ECOS"}
 {"indicator_id": "kr.kospi.d", "date": "2020-01-02", "value": 2175.17, "unit": "1980.01.04=100 ", "source": "ECOS"}
 {"indicator_id": "kr.kospi.d", "date": "2020-01-03", "value": 2176.46, "unit": "1980.01.04=100 ", "source": "ECOS"}
 {"indicator_id": "kr.kospi.d", "date": "2020-01-06", "value": 2155.07, "unit": "1980.01.04=100 ", "source": "ECOS"}
@@ -1792,3 +1795,19 @@
 {"indicator_id": "kr.kospi.d", "date": "2025-08-27", "value": 3187.16, "unit": "1980.01.04=100 ", "source": "ECOS"}
 {"indicator_id": "kr.kospi.d", "date": "2025-08-28", "value": 3196.32, "unit": "1980.01.04=100 ", "source": "ECOS"}
 {"indicator_id": "kr.kospi.d", "date": "2025-08-29", "value": 3186.01, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-01", "value": 3142.93, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-02", "value": 3172.35, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-03", "value": 3184.42, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-04", "value": 3200.83, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-05", "value": 3205.12, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-08", "value": 3219.59, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-09", "value": 3260.05, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-10", "value": 3314.53, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-11", "value": 3344.2, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-12", "value": 3395.54, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-15", "value": 3407.31, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-16", "value": 3449.62, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-17", "value": 3413.4, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-18", "value": 3461.3, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-19", "value": 3445.24, "unit": "1980.01.04=100 ", "source": "ECOS"}
+{"indicator_id": "kr.kospi.d", "date": "2025-09-22", "value": 3468.65, "unit": "1980.01.04=100 ", "source": "ECOS"}
