@@ -55,7 +55,7 @@ FinSight는 5인 팀 프로젝트의 뉴스 수집·분석 백엔드 서버입�
 
 **환경 파일 우선순위.** `ENV_FILE > .env > .env.dev > .env.prod` 순으로 설정을 읽게 해서, 로컬·개발·운영을 코드 수정 없이 전환할 수 있게 했습니다.
 
-**CI/CD.** main에 push하면 GitHub Actions가 이미지를 빌드·푸시하고 EC2에 SSH로 붙어 컨테이너를 교체합니다. 문서 변경(`docs/`, `README.md`)은 `paths-ignore`로 빼서 불필요한 배포를 막았습니다.
+**CI/CD.** main에 push하면 GitHub Actions가 이미지를 빌드·푸시하고 EC2에 SSH로 붙어 컨테이너를 교체합니다. 문서(`docs/`, `README.md`)나 프론트엔드(`frontend/`)만 바뀐 경우는 `paths-ignore`로 빼서 불필요한 배포를 막았습니다.
 
 **용어 요약 컬럼 (Progressive Disclosure).** 수집한 경제 용어의 정의(`definition`)가 너무 길어서 그대로 노출하면 화면이 부담스러웠습니다. `domain_terms`에 `summary` 컬럼을 추가하고(Alembic 마이그레이션), 요약을 먼저 보여주고 긴 정의는 필요할 때 펼치는 식으로 풀었습니다.
 
@@ -93,6 +93,14 @@ uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 - 헬스체크: `http://localhost:8000/health`
 - 메트릭: `http://localhost:8000/metrics`
 
+프론트엔드 실행 (상세: [frontend/README.md](frontend/README.md)):
+
+```bash
+cd frontend
+npm install
+npm start                   # http://localhost:3000
+```
+
 파이프라인 실행:
 
 ```bash
@@ -127,6 +135,7 @@ fin_sight_server/
 │   └── main.py         # FastAPI 앱 · CORS · /metrics
 ├── alembic/            # DB 마이그레이션
 ├── scripts/            # 뉴스/ECOS/레터 파이프라인
+├── frontend/           # React 웹 클라이언트
 ├── Dockerfile
 ├── docker-compose.prod.yml
 └── .github/workflows/deploy.yml   # CI/CD

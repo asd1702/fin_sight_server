@@ -66,5 +66,8 @@ archive/
 README.md
 LETTER_PIPELINE.md
 
+# Frontend (서버 이미지에 포함하지 않음)
+frontend/
+
 # Node modules (if any)
 node_modules/

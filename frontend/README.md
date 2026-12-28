@@ -1,70 +1,35 @@
-# Getting Started with Create React App
+# FinSight Client
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+FinSight의 웹 프론트엔드입니다. 금융 뉴스 조회·검색·상세 화면과 퀴즈 학습(Explore) 화면을 제공합니다.
 
-## Available Scripts
+## Tech Stack
 
-In the project directory, you can run:
+React 19, React Router, Create React App
 
-### `npm start`
+## 실행
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm install
+npm start        # http://localhost:3000
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+프로덕션 빌드는 `npm run build`로 만들며, 결과는 `build/`에 생성됩니다.
 
-### `npm test`
+## 백엔드 연결
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| 화면 | 호출 코드 | 서버 | 기본 주소 |
+| --- | --- | --- | --- |
+| 뉴스 | `src/api/news.js` | 이 레포의 FastAPI 서버 | `http://localhost:8000` |
+| 퀴즈(Explore) | `src/api/explore.js` | 퀴즈·로그인 서버 (이 레포에 없음) | `http://localhost:3000` |
 
-### `npm run build`
+`REACT_APP_API_BASE`를 지정하면 두 주소가 모두 그 값으로 바뀝니다.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 구조
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```
+src/
+├── api/          # 백엔드 호출
+├── components/   # news, explore 컴포넌트
+├── pages/        # 라우트별 화면
+└── App.js        # 라우팅
+```
